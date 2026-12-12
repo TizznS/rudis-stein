@@ -37,7 +37,7 @@ spec:
   source:
     # Public repository: Argo CD needs no credentials and no repository secret,
     # so `kubectl apply` is genuinely enough.
-    repoURL: https://github.com/stafel/rudis-stein
+    repoURL: https://github.com/TizznS/rudis-stein
     targetRevision: main
     path: charts/otel-lab
     helm:
